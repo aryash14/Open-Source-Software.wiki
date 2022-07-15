@@ -1,0 +1,1 @@
+This week we did project proposals and prepared the slides for the presentation on the goals of this project for this semester.
