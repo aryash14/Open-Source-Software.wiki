@@ -5,3 +5,7 @@ This week we did project proposals and prepared the slides for the presentation 
 # Lab 09
 
 I looked at some examples of the Code of Conduct. One of which was TenserFlow's code of conduct. Going to start writing a code of conduct for B-RIS this week.
+
+# Lab 10
+
+I learned more JavaScript. Still working on the Code of Conduct. I am aiming to make more progress this week. I will look at Submitty's Code of Conduct as well to see how they are written as an RCOS project.
